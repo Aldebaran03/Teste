@@ -34,8 +34,8 @@ def generalizedInertiaMat_build(n_arm,n_link,linkPosInert_wrtBase,CMPos_wrtBase,
             Hs_inertiaMatrix_aboutBase = sum_inertiaMatrix_aboutBase + inertiaTensor_inertial[:,:,0,0] # Hs
      
             
-            H0_inertiaBase = np.vstack(( np.hstack((sum(sum(mass_struct)) * np.eye(3) , sum(sum(mass_struct)) * skewSymmetricMat_build(CMPos_wrtBase))), 
-                            np.hstack((sum(sum(mass_struct)) * skewSymmetricMat_build(CMPos_wrtBase) , Hs_inertiaMatrix_aboutBase)))) 
+            H0_inertiaBase = np.vstack(( np.hstack((sum(sum(mass_struct)) * np.eye(3) , -sum(sum(mass_struct)) * skewSymmetricMat_build(CMPos_wrtBase))), 
+                np.hstack((sum(sum(mass_struct)) * skewSymmetricMat_build(CMPos_wrtBase) , Hs_inertiaMatrix_aboutBase))))
             
      
         
