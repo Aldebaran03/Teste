@@ -1,0 +1,14 @@
+###
+SM-nA
+##
+
+1. Os parâmetros de entrada são configurados em arquivos com nome "dataEntry_[].py". São 6 no total:
+
+- geoInert: massas, inércias, dimensão dos elos e posição das juntas iniciais; 
+- kinematics: telemetria inicial do espaço das juntas; 
+- control: modos de simulação, controlador e discretização; 
+- trajectory: valores finais de setpoints (o formato da trajetória é sempre de 5ª ordem);
+- externalForces: forças e torques externos; 
+- displayResults: flags de display dos gráficos. 
+
+2. Para ativar o detumbling, configurar flg_c_controlSpace = 2 e flg_c_detumbling = 1. 
