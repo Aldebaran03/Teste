@@ -28,7 +28,7 @@ def dataEntry_geoInert(inertiaMoments_struct, mass_struct, b_0, link_length):
     # yaw = 90° alinha os braços com +y quando q = 0 (igual ao MATLAB)
     phi_roll_joint1   = [0, 0]
     theta_pitch_joint1 = [0, 0]
-    yaw_psi_joint1    = [90, 90]
+    yaw_psi_joint1    = [90, -90]
 
     # POSIÇÃO DAS JUNTAS-PIVÔ (b_0 = [±L0/2, 0, 0], com L0 = 0.150 m)
     b_0[:, 0] = [ 0.075, 0, 0]  # Braço 1 (Direito)
