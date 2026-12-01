@@ -25,10 +25,10 @@ def robotDef_geoInert():
 
     ## PRE-PROCESSING
 
-    # positions of link's CM (alinhado com c11, c12, c13 do MATLAB)
+   # positions of link's CM (alinhado com c11, c12, c13 da Tabela 5 - Robô 1)
     c_links = np.array([[0.144, 0.144],
-                        [0.103, 0.103],
-                        [0.080, 0.080]])
+                        [0.144, 0.144],
+                        [0.103, 0.103]])
     for i_arm in range(n_arm):
         for i in range(n_link[i_arm]):
             J2CM_linkLength[i, i_arm] = c_links[i, i_arm]
